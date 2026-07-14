@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\ModbusTool.Domain\ModbusTool.Domain.csproj" />
+    <ProjectReference Include="..\ModbusTool.Infrastructure\ModbusTool.Infrastructure.csproj" />
+    <ProjectReference Include="..\ModbusTool.ViewModels\ModbusTool.ViewModels.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+</Project>

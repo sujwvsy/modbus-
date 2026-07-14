@@ -1,0 +1,11 @@
+/.agents
+/.vs
+/docs
+/logs
+/modbus工具详细需求规格说明书-2026-07-08-二次修订版.docx
+/modbus工具详细需求规格说明书-2026-07-08-修订版.docx
+/release
+
+# .NET 构建产物
+**/bin/
+**/obj/
